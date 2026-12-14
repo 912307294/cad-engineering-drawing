@@ -10,7 +10,7 @@
 生成的图框按「纸面 1:1」绘制（A3 = 420×297）。在布局里直接 1:1 插入；
 若要在模型空间用，按出图比例放大 N 倍后再插入（1:2 → 放大 2 倍）。
 
-依赖：ezdxf（可用 ~/.workbuddy/binaries/python/envs/cad 或 default 环境）
+依赖：ezdxf（用你自己的 Python 环境即可）
 """
 from __future__ import annotations
 
